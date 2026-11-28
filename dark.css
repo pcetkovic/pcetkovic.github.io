@@ -1,0 +1,18 @@
+/*-- scss:defaults --*/
+$body-bg: #222222;
+$navbar-bg: #262626;
+$navbar-fg: #dddddd;
+$navbar-hl: #ffffff;
+
+$dropdown-bg: #222222;
+$dropdown-link-color: #dddddd;
+$dropdown-link-hover-bg: #222222;
+$dropdown-link-active-bg: #222222;
+$dropdown-link-active-color: #ffffff;
+$dropdown-border-color: #333333;
+
+/*-- scss:rules --*/
+.navbar .dropdown-item.active,
+.navbar .dropdown-item:active {
+  font-weight: bold;
+}

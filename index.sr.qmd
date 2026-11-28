@@ -2,7 +2,7 @@
 title: 'Предраг Ћетковић'
 image: photo.jpg
 about:
-  template: trestles
+  template: jolla
   image-title: 'koentraire.at'
   #links:
   #  - icon: linkedin

@@ -16,8 +16,8 @@ format:
     # Zwei Themes => Quarto zeigt automatisch den Hell/Dunkel-Schalter in der Navbar.
     # Dunkel steht zuerst, also ist Dunkel (wie bisher) die Standardansicht.
     theme:
-      dark: cyborg
-      light: cosmo
+      light: [cosmo, light.css]
+      dark: [darkly, dark.css]
     css: styles.css
     toc: true
     fig-height: 10

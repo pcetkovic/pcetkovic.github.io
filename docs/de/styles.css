@@ -1,8 +1,62 @@
-/* Hier deine bisherige styles.css einfügen.
-   Wichtig: Farben, die nur zum dunklen Theme passen, besser nicht fest
-   eintragen, sonst sieht der helle Modus falsch aus (siehe README). */
+/* =========================================================
+   styles.css – gilt für hellen UND dunklen Modus
+   Farben, die nur zu einem Modus passen, gehören in
+   light.scss bzw. dark.scss, nicht hierher.
+   ========================================================= */
 
-/* Sprachumschalter von babelquarto */
+
+/* ---------- Navbar: Höhe ---------- */
+.navbar {
+  padding-top: 0.2rem !important;
+  padding-bottom: 0.2rem !important;
+  min-height: 0 !important;
+}
+
+
+/* ---------- Navbar: alles vertikal mittig ---------- */
+.navbar .navbar-collapse,
+.navbar .navbar-nav {
+  align-items: center;
+}
+
+
+/* ---------- Links, Titel und Sprachbutton gleich hoch ---------- */
+.navbar .navbar-brand,
+.navbar .nav-link,
+.navbar .dropdown-toggle,
+.navbar .btn,
+#languages-button {
+  display: flex;
+  align-items: center;
+  padding-top: 0.2rem !important;
+  padding-bottom: 0.2rem !important;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  line-height: 1.5 !important;
+}
+
+
+/* ---------- Sprachbutton (babelquarto): Farbe der Navbar ---------- */
+#languages-button,
+#languages-button:hover,
+#languages-button:focus,
+#languages-button.show,
+.navbar .dropdown-toggle,
+.navbar .dropdown-toggle:hover,
+.navbar .dropdown-toggle:focus,
+.navbar .dropdown-toggle.show,
+.navbar .btn,
+.navbar .btn:hover,
+.navbar .btn:focus {
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: inherit;
+}
+
+/* Sprachbutton fett (optional – Kommentarzeichen entfernen) */
+/*
 #languages-button {
   font-weight: 700;
 }
+*/
