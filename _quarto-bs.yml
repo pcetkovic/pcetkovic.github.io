@@ -1,0 +1,31 @@
+lang: bs
+website:
+  navbar:
+    left:
+      - href: index.qmd
+        text: O meni
+      #- href: posts.qmd
+      #  text: Blog
+      #- href: tracker.qmd
+      #  text: Praćenje
+      #- href: outlook.qmd
+      #  text: Prognoze
+      #- href: finsyst.qmd
+      #  text: Finansijski sistem
+  page-footer:
+    right: |
+      Napravljeno pomoću [Quarta](https://quarto.org).
+# Quarto bringt nicht für jede Sprache UI-Texte mit, daher hier selbst gesetzt:
+language:
+  toc-title-website: "Na ovoj stranici"
+  search-text-placeholder: "Pretraga"
+  search-no-results-text: "Nema rezultata"
+  search-matching-documents-text: "pronađeni dokumenti"
+  title-block-author-single: "Autor"
+  title-block-published: "Objavljeno"
+  listing-page-filter: "Filter"
+  listing-page-order-by: "Sortiraj po"
+  listing-page-order-by-default: "Zadano"
+  listing-page-order-by-date-asc: "Najstarije"
+  listing-page-order-by-date-desc: "Najnovije"
+  listing-page-no-matches: "Nema odgovarajućih stavki"

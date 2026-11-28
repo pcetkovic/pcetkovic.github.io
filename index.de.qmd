@@ -1,0 +1,16 @@
+---
+title: 'Predrag Ćetković'
+image: photo.jpg
+about:
+  template: trestles
+  image-title: 'koentraire.at'
+  #links:
+  #  - icon: linkedin
+  #    text: LinkedIn
+  #    href: 'https://www.linkedin.com/in/predrag-%C4%87etkovi%C4%87-821b83327/'
+  #  - icon: bluesky
+  #    text: Bluesky
+  #    href: 'https://bsky.app/profile/predragcetkovic.bsky.social'
+---
+
+Ich bin Ökonom und arbeite zu Themen der Makroökonomie, Geldtheorie und -politik, Fiskalpolitik, Kapitalflüsse, Sustainable/Digital Finance, Klima- und Naturrisiken sowie der sozial-ökologischen Transformation (insbesondere in den Sektoren Industrie, Energie und Bau). Diese Website enthält einen Blog sowie verschiedene Visualisierungen.

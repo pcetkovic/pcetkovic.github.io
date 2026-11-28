@@ -1,0 +1,30 @@
+lang: sr-Cyrl
+website:
+  navbar:
+    left:
+      - href: index.qmd
+        text: О мени
+      #- href: posts.qmd
+      #  text: Блог
+      #- href: tracker.qmd
+      #  text: Праћење
+      #- href: outlook.qmd
+      #  text: Прогнозе
+      #- href: finsyst.qmd
+      #  text: Финансијски систем
+  page-footer:
+    right: |
+      Направљено помоћу [Quarta](https://quarto.org).
+language:
+  toc-title-website: "На овој страници"
+  search-text-placeholder: "Претрага"
+  search-no-results-text: "Нема резултата"
+  search-matching-documents-text: "пронађени документи"
+  title-block-author-single: "Аутор"
+  title-block-published: "Објављено"
+  listing-page-filter: "Филтер"
+  listing-page-order-by: "Сортирај по"
+  listing-page-order-by-default: "Подразумевано"
+  listing-page-order-by-date-asc: "Најстарије"
+  listing-page-order-by-date-desc: "Најновије"
+  listing-page-no-matches: "Нема одговарајућих ставки"

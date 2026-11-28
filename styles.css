@@ -1,0 +1,8 @@
+/* Hier deine bisherige styles.css einfügen.
+   Wichtig: Farben, die nur zum dunklen Theme passen, besser nicht fest
+   eintragen, sonst sieht der helle Modus falsch aus (siehe README). */
+
+/* Sprachumschalter von babelquarto */
+#languages-button {
+  font-weight: 700;
+}

@@ -1,0 +1,16 @@
+---
+title: 'Predrag Ćetković'
+image: photo.jpg
+about:
+  template: trestles
+  image-title: 'koentraire.at'
+  #links:
+  #  - icon: linkedin
+  #    text: LinkedIn
+  #    href: 'https://www.linkedin.com/in/predrag-%C4%87etkovi%C4%87-821b83327/'
+  #  - icon: bluesky
+  #    text: Bluesky
+  #    href: 'https://bsky.app/profile/predragcetkovic.bsky.social'
+---
+
+Ja sam ekonomista i bavim se temama iz oblasti makroekonomije, monetarne teorije i politike, fiskalne politike, tokova kapitala, održivih/digitalnih finansija, klimatskih i prirodnih rizika te socio-ekološke tranzicije (posebno u sektorima industrije, energetike i građevinarstva). Ova web stranica sadrži blog i razne vizualizacije.

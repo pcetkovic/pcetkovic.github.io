@@ -1,0 +1,50 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: ''
+  # Bei eigener Domain diese eintragen, sonst https://USERNAME.github.io/REPO
+  site-url: "https://koentraire.at"
+  # Die Navbar-Einträge stehen in den Sprachprofilen _quarto-<code>.yml,
+  # damit die Beschriftungen pro Sprache übersetzt werden können.
+  page-footer:
+    border: true
+
+format:
+  html:
+    # Zwei Themes => Quarto zeigt automatisch den Hell/Dunkel-Schalter in der Navbar.
+    # Dunkel steht zuerst, also ist Dunkel (wie bisher) die Standardansicht.
+    theme:
+      dark: cyborg
+      light: cosmo
+    css: styles.css
+    toc: true
+    fig-height: 10
+    fig-width: 20
+    fig-format: svg
+    fig-dpi: 600
+    grid:
+      body-width: 2000px
+      sidebar-width: 200px
+      margin-width: 200px
+    include-in-header:
+      - header.html
+
+editor: source
+
+lang: en
+
+babelquarto:
+  languagelinks: navbar
+  mainlanguage: "en"
+  languages: ["de", "bs", "sr"]
+  languagecodes:
+    - name: en
+      text: "English"
+    - name: de
+      text: "Deutsch"
+    - name: bs
+      text: "Bosanski"
+    - name: sr
+      text: "Српски"

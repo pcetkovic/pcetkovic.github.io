@@ -1,0 +1,17 @@
+lang: de
+website:
+  navbar:
+    left:
+      - href: index.qmd
+        text: Über mich
+      #- href: posts.qmd
+      #  text: Blog
+      #- href: tracker.qmd
+      #  text: Tracker
+      #- href: outlook.qmd
+      #  text: Prognosen
+      #- href: finsyst.qmd
+      #  text: Finanzsystem
+  page-footer:
+    right: |
+      Erstellt mit [Quarto](https://quarto.org).

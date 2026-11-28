@@ -1,0 +1,17 @@
+lang: en
+website:
+  navbar:
+    left:
+      - href: index.qmd
+        text: About
+      #- href: posts.qmd
+      #  text: Blog
+      #- href: tracker.qmd
+      #  text: Tracker
+      #- href: outlook.qmd
+      #  text: Forecasting
+      #- href: finsyst.qmd
+      #  text: Financial System
+  page-footer:
+    right: |
+      Made with [Quarto](https://quarto.org).
